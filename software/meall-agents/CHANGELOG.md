@@ -1,3 +1,13 @@
+## 0.29.12 — December 17, 2026
+
+## Hosted access and release integrity
+- Support non-billed internal hosted deployments through machine-bound deployment tokens, without fabricated subscriptions or desktop license keys.
+- Reject restored desktop/foreign deployment authorization caches; clear revoked access and require finite internal authorization expiry.
+- Resume managed hosted defaults only after fresh verified startup.
+- Build and package immutable application/native ARM64 sandbox artifacts with exact source/version/digest matching and private-path exclusion.
+- Includes main-branch hosted seed recovery fixes.
+
+---
 ## 0.29.11 — November 25, 2026
 
 Make hosted seed memory indexing respect Gateway state ownership.
