@@ -1,3 +1,12 @@
+## 0.29.13 — December 18, 2026
+
+- Separate common terms, perpetual self-hosted licenses and managed hosting with clear per-order applicability.
+- Use one consistent legal viewer across dashboard, configuration and snapshots.
+- Record UI notice version and content hash separately from purchase-contract acceptance. Historical timestamps do not imply acceptance of revised contracts.
+- Clarify licensing, optional analytics, feedback, Web Push and service notifications without enabling optional tracking.
+- Preserve existing agreements and statutory rights: an app update does not create hosting or amend a purchase contract.
+
+---
 ## 0.29.12 — December 17, 2026
 
 ## Hosted access and release integrity
